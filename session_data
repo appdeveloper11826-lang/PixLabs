@@ -1,7 +1,7 @@
 {
   "kie_token": "ef96973cb41159059a118135a3ea06d4",
-  "token": "user:1252-3CCid1XhVswh6MOOMHlh",
-  "x_api_token": "ab338ff30ceff07c3408fd27180f6eda5d54f3c279b3713428a33bcf8ef9b7ab",
+  "token": "",
+  "x_api_token": "",
   "version_number": "1.0.0",
   "flow_lite_model_name": "veo-3.1-lite",
   "flow_fast_model_name": "veo-3.1-lite",
