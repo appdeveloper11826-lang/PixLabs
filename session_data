@@ -5,7 +5,7 @@
   "version_number": "1.0.0",
   "flow_lite_model_name": "veo-3.1-lite",
   "flow_fast_model_name": "veo-3.1-lite",
-  "omni_model_name": "omni-flash",
+  "omni_model_name": "omni-flash-1.2",
   "daily_count_veo_fast": 10,
   "daily_count_veo_lite": 10,
   "daily_count_grok": 10,
@@ -17,7 +17,7 @@
   "daily_count_pica": 5,
   "is_omni_on": false,
   "omni_mails": [
-    "raihan.twinbit@gmail.com"
+    "programanalyzer1@gmail.com"
   ],
   "is_fallback_image": false,
   "banner": [
